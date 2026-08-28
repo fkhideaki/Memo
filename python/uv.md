@@ -17,6 +17,7 @@ powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | ie
 
 ## 依存関係を追加
 - `uv add requests`
+- `uv add "tkinterdnd2; sys_platform == 'win32'"`
 
 ## VSCodeでのテスト
 - Python インタープリタの選択
