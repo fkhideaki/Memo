@@ -10,9 +10,17 @@
   - deactivate
 - VSCodeで
   - コマンドから、Python: Select Interpreter で仮想環境を指定するか、下記を設定する
+  - linux
   ```
   {
       "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
+      "python.analysis.diagnosticMode": "workspace"
+  }
+  ```
+  - windows
+  ```
+  {
+      "python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe",
       "python.analysis.diagnosticMode": "workspace"
   }
   ```
